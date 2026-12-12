@@ -29,7 +29,7 @@ Just clone the repo and start exploring:
 
 ```bash
 git clone https://github.com/opencodeiiita/GoGit-6.0.git
-cd GoGit-5.0
+cd GoGit-6.0
 
 ```
 
