@@ -1,4 +1,4 @@
-# GoGit-5.0 (づ ◕‿◕ )づ
+# GoGit-6.0 (づ ◕‿◕ )づ
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-6.0-blueviolet?style=for-the-badge" />
