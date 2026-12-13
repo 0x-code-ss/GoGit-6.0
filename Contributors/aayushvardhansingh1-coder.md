@@ -2,4 +2,4 @@
 
 **Roll Number**: IIT2026195
 
-**Hobbies**: Playing Table tennis & Squash 
+**Interests**: competitive programming , web development.
