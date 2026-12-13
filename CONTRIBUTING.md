@@ -1,6 +1,6 @@
-# Contributing to The Last Hand
+# Contributing to GoGit
 
-Thanks for your interest in contributing! This project is open source, built with **raylib** and **C++17**, and welcomes contributions of all sizes, including code, bug reports, art, and ideas.
+Thanks for your interest in contributing! 
 
 ## Pull request checklist
 
