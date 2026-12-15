@@ -41,7 +41,7 @@ and read the [CONTRIBUTING.md](https://github.com/opencodeiiita/GoGit-6.0/blob/m
 GoGit-6.0/
 ├── puzzles/            # Fun puzzles/escape rooms
 ├── tasks/              # (Will be added as event progresses)
-├── Contributors/       # The Hall of Fame
+├── Contributor/        # The Hall of Fame
 ├── CONTRIBUTING.md     # Contribution rules & workflow
 └── README.md           # You're here :)
 ```
